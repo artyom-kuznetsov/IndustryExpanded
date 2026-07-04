@@ -493,7 +493,7 @@ pm_wet_drilling_building_iron_mine = {
 	}
 }
 
-pm_dynamite_building_iron_mine = {
+REPLACE:pm_dynamite_building_iron_mine = {
 	texture = "gfx/interface/icons/production_method_icons/dynamite.dds"
 	state_modifiers = {
 		workforce_scaled = {

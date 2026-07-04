@@ -29,7 +29,7 @@
 		s:STATE_SAVOY = { add_state_trait = state_trait_small_copper_field }
 		s:STATE_EASTERN_THRACE = { add_state_trait = state_trait_small_copper_field }
 		s:STATE_VENETIA = { add_state_trait = state_trait_medium_copper_field }
-		s:STATE_BULGARIA = { add_state_trait = state_trait_medium_copper_field }
+		s:STATE_BULGARIA = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_VALENCIA = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_EASTERN_SERBIA = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_SKOPIA = { add_state_trait = state_trait_medium_copper_field }
@@ -44,11 +44,11 @@
 		s:STATE_LOWER_SILESIA = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_SLOVAKIA = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_LESSER_POLAND = { add_state_trait = state_trait_medium_copper_field }
-		s:STATE_WEST_GALICIA = { add_state_trait = state_trait_medium_copper_field }
-		s:STATE_SOUTHERN_TRANSYLVANIA = { add_state_trait = state_trait_medium_copper_field }
-		s:STATE_NORTHERN_TRANSYLVANIA = { add_state_trait = state_trait_medium_copper_field }
+		s:STATE_WEST_GALICIA = { add_state_trait = state_trait_large_copper_field }
+		s:STATE_SOUTHERN_TRANSYLVANIA = { add_state_trait = state_trait_large_copper_field }
+		s:STATE_NORTHERN_TRANSYLVANIA = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_CENTRAL_HUNGARY = { add_state_trait = state_trait_small_copper_field }
-		s:STATE_BEKES = { add_state_trait = state_trait_small_copper_field }
+		s:STATE_BEKES = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_SLOVAKIA = { add_state_trait = state_trait_huge_copper_field }
 		
 		## NORTH AFRICA
@@ -74,7 +74,6 @@
 		s:STATE_NAMAQUALAND = { add_state_trait = state_trait_large_copper_field }
 		
 		## NORTH AMERICA
-		s:STATE_NEW_MEXICO = { add_state_trait = state_trait_small_copper_field }
 		s:STATE_BAJA_CALIFORNIA = { add_state_trait = state_trait_small_copper_field }
 		s:STATE_CALIFORNIA = { add_state_trait = state_trait_small_copper_field }
 		s:STATE_OKLAHOMA = { add_state_trait = state_trait_small_copper_field }
@@ -91,12 +90,13 @@
 		s:STATE_SASKATCHEWAN = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_YUKON_TERRITORY = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_NORTHWEST_TERRITORIES = { add_state_trait = state_trait_medium_copper_field }
-		s:STATE_ALASKA = { add_state_trait = state_trait_medium_copper_field }
+		s:STATE_ALASKA = { add_state_trait = state_trait_huge_copper_field }
 		s:STATE_ARIZONA = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_NEW_MEXICO = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_JALISCO = { add_state_trait = state_trait_medium_copper_field }
-		s:STATE_IDAHO = { add_state_trait = state_trait_medium_copper_field }
-		s:STATE_MONTANA = { add_state_trait = state_trait_medium_copper_field }
+		s:STATE_IDAHO = { add_state_trait = state_trait_large_copper_field }
+		s:STATE_MONTANA = { add_state_trait = state_trait_huge_copper_field }
+		s:STATE_WYOMING = { add_state_trait = state_trait_huge_copper_field }
 		s:STATE_WASHINGTON = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_CHIHUAHUA = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_NEVADA = { add_state_trait = state_trait_large_copper_field }
@@ -122,7 +122,8 @@
 		s:STATE_TUCUMAN = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_JUJUY = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_RIO_NEGRO = { add_state_trait = state_trait_medium_copper_field }
-		s:STATE_POTOSI = { add_state_trait = state_trait_medium_copper_field }
+		s:STATE_AREQUIPA = { add_state_trait = state_trait_medium_copper_field }
+		s:STATE_POTOSI = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_CAJAMARCA = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_CAUCA = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_PIAUI = { add_state_trait = state_trait_small_copper_field }
@@ -132,8 +133,9 @@
 		s:STATE_CUNDINAMARCA = { add_state_trait = state_trait_small_copper_field }
 		s:STATE_ANTOFAGASTA = { add_state_trait = state_trait_gigantic_copper_field }
 		s:STATE_LIMA = { add_state_trait = state_trait_large_copper_field }
+		s:STATE_TARAPACA = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_PATAGONIA = { add_state_trait = state_trait_large_copper_field }
-		s:STATE_LOS_RIOS = { add_state_trait = state_trait_large_copper_field }
+		s:STATE_LOS_RIOS = { add_state_trait = state_trait_gigantic_copper_field }
 		s:STATE_SANTIAGO = { add_state_trait = state_trait_huge_copper_field }
 		
 		## MIDDLE EAST explosive mining
@@ -146,7 +148,7 @@
 		s:STATE_SISTAN = { add_state_trait = state_trait_small_copper_field }
 		s:STATE_FARS = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_ISFAHAN = { add_state_trait = state_trait_medium_copper_field }
-		s:STATE_TRABZON = { add_state_trait = state_trait_medium_copper_field }
+		s:STATE_TRABZON = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_HUDAVENDIGAR = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_ERZURUM = { add_state_trait = state_trait_large_copper_field }
 		

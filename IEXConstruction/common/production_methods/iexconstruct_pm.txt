@@ -415,7 +415,12 @@ pm_fabric_wood_cs = {
 	texture = "gfx/interface/icons/production_method_icons/dye_workshops.dds"
 	
 	unlocking_technologies = {
-		lathe
+		canneries
+	}
+
+	unlocking_production_methods = {
+		pm_iron_frame_cs
+		pm_steel_frame_cs
 	}
 
 	country_modifiers = {
@@ -439,6 +444,11 @@ pm_fabric_hardwood_cs = {
 		lathe
 	}
 
+	unlocking_production_methods = {
+		pm_iron_frame_cs
+		pm_steel_frame_cs
+	}
+
 	country_modifiers = {
 		workforce_scaled = {
 			country_construction_add = 1.8
@@ -460,6 +470,11 @@ pm_glass_cs = {
 		precise_metalworking
 	}
 
+	unlocking_production_methods = {
+		pm_iron_frame_cs
+		pm_steel_frame_cs
+	}
+
 	country_modifiers = {
 		workforce_scaled = {
 			country_construction_add = 3
@@ -479,6 +494,11 @@ pm_plastic_glass_cs = {
 	
 	unlocking_technologies = {
 		plastics
+	}
+
+	unlocking_production_methods = {
+		pm_iron_frame_cs
+		pm_steel_frame_cs
 	}
 
 	country_modifiers = {

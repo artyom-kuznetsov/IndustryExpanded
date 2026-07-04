@@ -196,6 +196,7 @@
  # FURNITURE MANUFACTORIES
  pm_plastic_furniture:0 "Home Appliances"
  pm_luxury_furniture_focus:0 "Luxury Furniture Focus"
+ pm_luxury_furniture_focus_2:0 "Luxury Furniture Specialty"
  
  # GLASSWORKS
  pmg_houseware:0 "Houseware"
@@ -315,3 +316,10 @@
  
  pm_lr_radios:0 "Long-Range Radios"
  pm_experimental_telephones:0 "Experimental Telephones"
+ 
+ # STEEL MILLS
+ pm_steel_steam_overhead_cranes:0 "Steam Overhead Cranes"
+ pm_steel_wellman_machine:0 "Wellman Machine"
+ pm_steel_ueghling_pig_casting_machine:0 "Ueghling Pig Casting Machine"
+ pm_steel_mechanical_roller_tables:0 "Mechanical Rollers"
+ pm_steel_continuous_casting:0 "Continuous Casting"

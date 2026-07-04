@@ -98,6 +98,7 @@ REPLACE_OR_CREATE:pmg_luxury_building_furniture_manufactory = {
 		pm_luxury_furniture
 		pm_precision_tools
 		pm_luxury_furniture_focus
+		pm_luxury_furniture_focus_2
 	}
 }
 

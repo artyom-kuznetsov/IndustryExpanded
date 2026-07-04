@@ -597,6 +597,24 @@ REPLACE_OR_CREATE:pm_luxury_furniture_focus = {
 	}
 }
 
+pm_luxury_furniture_focus_2 = {
+	texture = "gfx/interface/icons/production_method_icons/centrifugal_machine.dds"
+
+	unlocking_production_methods = {
+		pm_plastic_furniture
+	}
+	
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			
+			# output goods
+			goods_output_furniture_add = -120			# 
+			goods_output_luxury_furniture_add = 60		# NO PROFIT
+		}					
+	}
+}
+
 ### PAPER MILL #
 REPLACE_OR_CREATE:pm_handcrafting_paper = {
 	texture = "gfx/interface/icons/production_method_icons/furniture_handicraft.dds"	# VANILLA FILE

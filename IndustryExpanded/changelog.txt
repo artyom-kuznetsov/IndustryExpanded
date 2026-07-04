@@ -1,6 +1,22 @@
+[h1]Core v14.1.0[/h1]
+- Overhauled [b]Steel Mills[/b] building PMs and brought this factory in line with others. Basically it was nerfed. 
+	- Construction cost reduced 800 >> 600.
+	- Added 5 brand new automation PMs.
+
+- Added new PM for [b]Furniture Manufactories[/b] to focus Luxury Furniture even more.
+
 - Vanilla companies now support Oil Refineries.
 - Removed requirement for access to electricity for Automated Saw Mills.
 
+- Reverted trade centers to vanilla.
+- Adjusted Copper deposits on the world map. Filled some gaps, increased deposit sizes accordingly to real-world data.
+- Increased Copper deposit levels from state traits.
+
+- Glassworks "Wooden Appliances" PM moved from Canneries to Crystal Glass.
+
+[h2]UrbanismPlus v2.3[/h2]
+- Construction sector "Wood-Fabric PM" now unavailable if using wooden frames.
+- Construction sector "Reinforced Frames PM" moved from Lathe to Canneries tech.
 
 
 [h1]Core v14.0.0[/h1]

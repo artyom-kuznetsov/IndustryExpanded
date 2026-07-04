@@ -29,7 +29,7 @@ state_trait_large_copper_field = {
     icon = "gfx/interface/icons/state_trait_icons/copper_field.dds"
 	
 	modifier = {
-		state_building_copper_mine_max_level_add = 40
+		state_building_copper_mine_max_level_add = 45
 	}
 	
 }
@@ -38,7 +38,7 @@ state_trait_huge_copper_field = {
     icon = "gfx/interface/icons/state_trait_icons/copper_field.dds"
 	
 	modifier = {
-		state_building_copper_mine_max_level_add = 60
+		state_building_copper_mine_max_level_add = 75
 	}
 	
 }
@@ -47,7 +47,7 @@ state_trait_gigantic_copper_field = {
     icon = "gfx/interface/icons/state_trait_icons/copper_field.dds"
 	
 	modifier = {
-		state_building_copper_mine_max_level_add = 90
+		state_building_copper_mine_max_level_add = 105
 	}
 	
 }
