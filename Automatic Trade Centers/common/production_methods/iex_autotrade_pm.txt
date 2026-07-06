@@ -1,0 +1,68 @@
+﻿
+INJECT:pm_market_stalls = {
+	building_modifiers = {
+		level_scaled = {
+			state_building_trade_center_max_level_add = 1
+		}
+	}
+}
+
+INJECT:pm_market_squares = {
+	building_modifiers = {
+		level_scaled = {
+			state_building_trade_center_max_level_add = 1
+		}
+	}
+}
+
+INJECT:pm_covered_markets = {
+	building_modifiers = {
+		level_scaled = {
+			state_building_trade_center_max_level_add = 1
+		}
+	}
+}
+
+INJECT:pm_arcades = {
+	building_modifiers = {
+		level_scaled = {
+			state_building_trade_center_max_level_add = 1
+		}
+	}
+}
+
+REPLACE:pm_trade_center = {
+	texture = "gfx/interface/icons/production_method_icons/trade_center.dds"
+	replacement_if_valid = pm_trade_center_principle_external_trade_2
+	is_hidden_when_unavailable = yes
+
+	state_modifiers = {
+		level_scaled = {
+			state_weekly_trades_add = 2
+			state_trade_capacity_add = 20
+		}
+	}
+}
+
+REPLACE:pm_trade_center_principle_external_trade_2 = {
+	texture = "gfx/interface/icons/production_method_icons/trade_center.dds"
+	is_hidden_when_unavailable = yes
+
+	unlocking_principles = {
+		principle_external_trade_2
+		principle_external_trade_3
+	}
+
+	country_modifiers = {
+		level_scaled = {
+			country_influence_add = 0.5
+		}
+	}
+
+	state_modifiers = {
+		level_scaled = {
+			state_weekly_trades_add = 2
+			state_trade_capacity_add = 20
+		}
+	}
+}

@@ -54,7 +54,7 @@ NOTE! All translations below are currently outdated. If you want, you can upload
 
 
 [h2]Metadata[/h2]
-Mod version: [b]v14.0.0[/b]
+Mod version: [b]v14.1.0[/b]
 Game version: [b]v1.13.X[/b]
 
 Thanks for playing Industry Expanded!

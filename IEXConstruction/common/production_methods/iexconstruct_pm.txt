@@ -398,6 +398,10 @@ pm_dynamite_cs = {
 pm_fabric_cs = {
 	texture = "gfx/pm_icons/cloth_main.dds"
 	
+	unlocking_production_methods = {
+		pm_wooden_cs
+	}
+
 	country_modifiers = {
 		workforce_scaled = {
 			country_construction_add = 0.5
@@ -413,10 +417,6 @@ pm_fabric_cs = {
 
 pm_fabric_wood_cs = {
 	texture = "gfx/interface/icons/production_method_icons/dye_workshops.dds"
-	
-	unlocking_technologies = {
-		canneries
-	}
 
 	unlocking_production_methods = {
 		pm_iron_frame_cs
@@ -441,7 +441,7 @@ pm_fabric_hardwood_cs = {
 	texture = "gfx/pm_icons/hardwood_cs.dds"
 	
 	unlocking_technologies = {
-		lathe
+		canneries
 	}
 
 	unlocking_production_methods = {
@@ -535,7 +535,7 @@ REPLACE:pm_market_stalls = {
 
 	state_modifiers = {
 		level_scaled = {
-			state_building_construction_sector_max_level_add = 0.1
+			state_building_construction_sector_max_level_add = 0.2
 		}
 	}
 }
@@ -561,7 +561,7 @@ REPLACE:pm_market_squares = {
 
 	state_modifiers = {
 		level_scaled = {
-			state_building_construction_sector_max_level_add = 0.1
+			state_building_construction_sector_max_level_add = 0.25
 		}
 	}
 }
@@ -588,7 +588,7 @@ REPLACE:pm_covered_markets = {
 
 	state_modifiers = {
 		level_scaled = {
-			state_building_construction_sector_max_level_add = 0.1
+			state_building_construction_sector_max_level_add = 0.3
 		}
 	}
 }
@@ -616,7 +616,7 @@ REPLACE:pm_arcades = {
 
 	state_modifiers = {
 		level_scaled = {
-			state_building_construction_sector_max_level_add = 0.1
+			state_building_construction_sector_max_level_add = 0.35
 		}
 	}
 

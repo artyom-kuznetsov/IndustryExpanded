@@ -1,0 +1,8 @@
+﻿
+state_building_trade_center_max_level_add={
+	decimals=0
+	color=good
+	game_data={
+		ai_value=0
+	}
+}

@@ -1,0 +1,15 @@
+﻿
+REPLACE:bg_trade = {
+	parent_group = bg_private_infrastructure
+	auto_place_buildings = yes
+
+	lens = trade
+
+	subsidized = no
+
+	has_trade_revenue = yes
+
+	default_building = building_trade_center
+
+	can_use_slaves = yes
+}

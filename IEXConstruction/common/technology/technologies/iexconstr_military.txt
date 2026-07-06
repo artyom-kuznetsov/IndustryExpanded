@@ -2,13 +2,11 @@
 INJECT:hydraulic_cranes = {
 	modifier = {
 		building_construction_sector_throughput_add = 0.02
-		state_building_construction_sector_max_level_add = 2
 	}
 }
 
 INJECT:gantry_cranes = {
 	modifier = {
 		building_construction_sector_throughput_add = 0.03
-		state_building_construction_sector_max_level_add = 3
 	}
 }
