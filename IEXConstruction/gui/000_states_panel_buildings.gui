@@ -564,14 +564,14 @@ types state_panel_types {
 
 						header_building_item = {
 							visible = no
-							datacontext = "[StatesPanel.AccessBuilding('building_naval_base')]"
+							datacontext = "[StatesPanel.AccessBuilding('building_naval_administration')]"
 
 							tooltipwidget = {
 								FancyTooltip_Building = {}
 							}
 
 							blockoverride "text" {
-								text = "TOTAL_NAVAL_BASE"
+								text = "TOTAL_NAVAL_ADMINISTRATION"
 							}					
 						}
 
@@ -612,9 +612,6 @@ types state_panel_types {
 				datacontext = "[StatesPanel.AccessBuilding('building_conscription_center')]"
 			}
 
-			buildings_list_item = {
-				datacontext = "[StatesPanel.AccessBuilding('building_naval_base')]"
-			}
 			
 			buildings_list = {
 				blockoverride "datamodel" {

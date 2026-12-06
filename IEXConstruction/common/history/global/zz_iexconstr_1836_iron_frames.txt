@@ -1,0 +1,295 @@
+﻿# Restore the modular equivalent of vanilla historical iron-frame construction.
+GLOBAL = {
+	if = {
+		limit = { game_date < 1836.1.2 }
+		s:STATE_BRANDENBURG.region_state:PRU ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_FLANDERS.region_state:BEL ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_HOME_COUNTIES.region_state:GBR ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_ILE_DE_FRANCE.region_state:FRA ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_LANCASHIRE.region_state:GBR ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_LOWER_SILESIA.region_state:PRU ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_LOWLANDS.region_state:GBR ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_MASSACHUSETTS.region_state:USA ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_NEW_YORK.region_state:USA ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_OHIO.region_state:USA ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_PENNSYLVANIA.region_state:USA ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_RHINELAND.region_state:PRU ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_RHONE.region_state:FRA ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_SVEALAND.region_state:SWE ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_UPPER_SILESIA.region_state:PRU ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_WALLONIA.region_state:BEL ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+		s:STATE_YORKSHIRE.region_state:GBR ?= {
+			if = {
+				limit = {
+                    has_building = building_construction_sector
+                    NOT = {
+                        is_production_method_active = {
+                            building_type = building_construction_sector
+                            production_method = pm_iron_frame_cs
+                        }
+                    }
+                }
+				activate_production_method = {
+					building_type = building_construction_sector
+					production_method = pm_iron_frame_cs
+				}
+			}
+		}
+	}
+}

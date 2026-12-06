@@ -1,0 +1,11 @@
+﻿# Vanilla history uses these keys. Assign the corresponding modular IEX method in game.
+INJECT:pm_wooden_buildings = {
+    replacement_if_valid = pm_wooden_cs
+    is_default = no
+    is_hidden_when_unavailable = yes
+}
+
+INJECT:pm_iron_frame_buildings = {
+    replacement_if_valid = pm_iron_frame_cs
+    is_hidden_when_unavailable = yes
+}

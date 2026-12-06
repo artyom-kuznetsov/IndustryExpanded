@@ -15,6 +15,8 @@ REPLACE:pmg_base_building_construction_sector = {
 		pm_wooden_cs
 		pm_iron_frame_cs
 		pm_steel_frame_cs
+		pm_wooden_buildings
+		pm_iron_frame_buildings
 	}
 }
 

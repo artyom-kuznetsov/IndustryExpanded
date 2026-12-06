@@ -624,7 +624,6 @@ REPLACE:pm_arcades = {
 		}
 	}
 
-	required_input_goods = electricity
 }
 
 

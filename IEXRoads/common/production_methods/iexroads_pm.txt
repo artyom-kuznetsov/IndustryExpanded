@@ -231,68 +231,6 @@ REPLACE_OR_CREATE:pm_early_trains = {
 	}
 }
 
-REPLACE_OR_CREATE:pm_steam_trains = {
-	texture = "gfx/interface/icons/production_method_icons/trains_steam.dds"
-	replacement_if_valid = pm_steam_trains_principle_transport_3
-
-	unlocking_technologies = {
-		steel_railway_cars
-	}
-
-	building_modifiers = {
-		workforce_scaled = {
-			goods_input_engines_add = 5 # 300
-			goods_input_coal_add = 5 # 150
-			goods_output_transportation_add = 25 # 750
-		}
-		level_scaled = {
-			building_employment_laborers_add = 500
-			building_employment_machinists_add = 300
-			building_employment_clerks_add = 200
-		}
-	}
-
-	state_modifiers = {
-		workforce_scaled = {
-			state_infrastructure_add = 25
-			state_pollution_generation_add = 20
-		}
-	}
-}
-
-REPLACE_OR_CREATE:pm_steam_trains_principle_transport_3 = {
-	texture = "gfx/interface/icons/production_method_icons/trains_steam.dds"
-	is_hidden_when_unavailable = yes
-
-	unlocking_principles = {
-		principle_transport_3
-	}
-
-	unlocking_technologies = {
-		steel_railway_cars
-	}
-
-	building_modifiers = {
-		workforce_scaled = {
-			goods_input_engines_add = 6 # 300
-			goods_input_coal_add = 6 # 150
-			goods_output_transportation_add = 30 # 750
-		}
-		level_scaled = {
-			building_employment_laborers_add = 500
-			building_employment_machinists_add = 300
-			building_employment_clerks_add = 200
-		}
-	}
-
-	state_modifiers = {
-		workforce_scaled = {
-			state_infrastructure_add = 30
-			state_pollution_generation_add = 25
-		}
-	}
-}
-
 REPLACE_OR_CREATE:pm_electric_trains = {
 	texture = "gfx/interface/icons/production_method_icons/trains_electric.dds"
 	replacement_if_valid = pm_electric_trains_principle_transport_3
