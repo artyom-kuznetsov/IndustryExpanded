@@ -536,7 +536,7 @@ REPLACE:pm_market_stalls = {
 	state_modifiers = {
 		level_scaled = {
 			state_building_construction_sector_max_level_add = 0.25
-			state_building_trade_center_max_level_add = 1
+			
 		}
 	}
 }
@@ -563,7 +563,7 @@ REPLACE:pm_market_squares = {
 	state_modifiers = {
 		level_scaled = {
 			state_building_construction_sector_max_level_add = 0.35
-			state_building_trade_center_max_level_add = 1
+			
 		}
 	}
 }
@@ -591,7 +591,7 @@ REPLACE:pm_covered_markets = {
 	state_modifiers = {
 		level_scaled = {
 			state_building_construction_sector_max_level_add = 0.4
-			state_building_trade_center_max_level_add = 1
+			
 		}
 	}
 }
@@ -620,7 +620,7 @@ REPLACE:pm_arcades = {
 	state_modifiers = {
 		level_scaled = {
 			state_building_construction_sector_max_level_add = 0.5
-			state_building_trade_center_max_level_add = 1
+			
 		}
 	}
 
