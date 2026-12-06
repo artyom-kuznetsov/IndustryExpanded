@@ -335,8 +335,8 @@ REPLACE_OR_CREATE:pm_houseware_plastics = {
 	}
 	
 	unlocking_production_methods = {
-		crystal_glass
-		leaded_glass
+		pm_crystal_glass
+		pm_leaded_glass
 	}
 	
 	building_modifiers = {

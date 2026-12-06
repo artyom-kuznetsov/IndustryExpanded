@@ -1,0 +1,129 @@
+﻿# Vanilla dye workshops at the start of 1836 use the equivalent textile method in IEX.
+GLOBAL = {
+	s:STATE_ALSACE_LORRAINE.region_state:FRA ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_EAST_PRUSSIA.region_state:PRU ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_FLANDERS.region_state:BEL ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_GUYENNE.region_state:FRA ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_HOLLAND.region_state:NET ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_HOME_COUNTIES.region_state:GBR ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_ILE_DE_FRANCE.region_state:FRA ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_LANCASHIRE.region_state:GBR ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_LOWER_SILESIA.region_state:PRU ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_MASSACHUSETTS.region_state:USA ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_MIDLANDS.region_state:GBR ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_NEW_YORK.region_state:USA ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_NORMANDY.region_state:FRA ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_NORTH_RHINE.region_state:PRU ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_PENNSYLVANIA.region_state:USA ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_PICARDY.region_state:FRA ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_PROVENCE.region_state:FRA ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_RHONE.region_state:FRA ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_UPPER_SILESIA.region_state:PRU ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_WEST_COUNTRY.region_state:GBR ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+	s:STATE_YORKSHIRE.region_state:GBR ?= {
+		activate_production_method = {
+			building_type = building_textile_mill
+			production_method = pm_dyed_clothes
+		}
+	}
+}

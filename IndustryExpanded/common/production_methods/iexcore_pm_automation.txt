@@ -1240,7 +1240,6 @@ REPLACE:pm_refrigerated_storage_building_livestock_ranch = {
 		}
 	}
 
-	required_input_goods = electricity
 }
 
 REPLACE:pm_refrigerated_rail_cars_building_livestock_ranch = {
@@ -1265,7 +1264,6 @@ REPLACE:pm_refrigerated_rail_cars_building_livestock_ranch = {
 		}
 	}
 
-	required_input_goods = electricity
 }
 
 ### TOOLING WORKSHOPS ###

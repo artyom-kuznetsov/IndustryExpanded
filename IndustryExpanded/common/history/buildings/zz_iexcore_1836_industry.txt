@@ -1,0 +1,1422 @@
+﻿# Industry Expanded starting industries. Vanilla 1.15.3 outputs were transferred
+# to the existing IEX specialist buildings, rounded to whole levels across countries and then across their source states.
+BUILDINGS = {
+	s:STATE_ABRUZZO = {
+		region_state:SIC = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:SIC" levels = 1 region = "STATE_ABRUZZO" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_AGRA = {
+		region_state:BIC = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:BIC" levels = 1 region = "STATE_AGRA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:BIC" levels = 3 region = "STATE_AGRA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_ALASKA = {
+		region_state:ALK = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					company = { type = "company_russian_american_company" country = "c:RUS" levels = 1 }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_ALBANIA = {
+		region_state:TUR = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:TUR" levels = 1 region = "STATE_ALBANIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_ALENTEJO = {
+		region_state:POR = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:POR" levels = 1 region = "STATE_ALENTEJO" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_ALSACE_LORRAINE = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:FRA" levels = 1 region = "STATE_ALSACE_LORRAINE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_ANHALT = {
+		region_state:PRU = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:PRU" levels = 1 region = "STATE_ANHALT" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_AQUITAINE = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:FRA" levels = 1 region = "STATE_AQUITAINE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_ASTURIAS = {
+		region_state:SPA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:SPA" levels = 1 region = "STATE_ASTURIAS" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_AUVERGNE_LIMOUSIN = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:FRA" levels = 1 region = "STATE_AUVERGNE_LIMOUSIN" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_BADEN = {
+		region_state:BAD = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:BAD" levels = 1 region = "STATE_BADEN" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_BAGHDAD = {
+		region_state:TUR = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:TUR" levels = 1 region = "STATE_BAGHDAD" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_BAVARIA = {
+		region_state:BAV = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:BAV" levels = 1 region = "STATE_BAVARIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+			create_building = {
+				building = "building_distillery"
+				add_ownership = {
+					building = { type = "building_distillery" country = "c:BAV" levels = 3 region = "STATE_BAVARIA" }
+					building = { type = "building_financial_district" country = "c:BAV" levels = 1 region = "STATE_BAVARIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_alcohol_production" }
+			}
+		}
+	}
+	s:STATE_BLUE_NILE = {
+		region_state:EGY = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:EGY" levels = 1 region = "STATE_BLUE_NILE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_BOHEMIA = {
+		region_state:AUS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:AUS" levels = 1 region = "STATE_BOHEMIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_BOMBAY = {
+		region_state:BIC = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:BIC" levels = 1 region = "STATE_BOMBAY" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:BIC" levels = 6 region = "STATE_BOMBAY" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_BREST = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:RUS" levels = 4 region = "STATE_INGRIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_BRITTANY = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:FRA" levels = 1 region = "STATE_BRITTANY" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_BULGARIA = {
+		region_state:TUR = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:TUR" levels = 1 region = "STATE_BULGARIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_BURGUNDY = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:FRA" levels = 1 region = "STATE_BURGUNDY" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_CAMPANIA = {
+		region_state:SIC = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:SIC" levels = 1 region = "STATE_CAMPANIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_CATALONIA = {
+		region_state:SPA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:SPA" levels = 1 region = "STATE_CATALONIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_CENTRAL_CUBA = {
+		region_state:CUB = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:CUB" levels = 1 region = "STATE_CENTRAL_CUBA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_CENTRAL_JAVA = {
+		region_state:DEI = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:DEI" levels = 1 region = "STATE_CENTRAL_JAVA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_CENTRAL_PROVINCES = {
+		region_state:NAG = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:NAG" levels = 1 region = "STATE_CENTRAL_PROVINCES" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_CHAMPAGNE = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:FRA" levels = 1 region = "STATE_CHAMPAGNE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_CHUGOKU = {
+		region_state:JAP = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:JAP" levels = 2 region = "STATE_CHUGOKU" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_CIRCARS = {
+		region_state:BIC = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:BIC" levels = 8 region = "STATE_CIRCARS" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_CROATIA = {
+		region_state:CRO = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:AUS" levels = 1 region = "STATE_AUSTRIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_DELHI = {
+		region_state:BIC = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:BIC" levels = 2 region = "STATE_DELHI" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+		region_state:MUG = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:MUG" levels = 3 region = "STATE_DELHI" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_EASTERN_NORWAY = {
+		region_state:NOR = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:NOR" levels = 1 region = "STATE_EASTERN_NORWAY" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_EAST_BENGAL = {
+		region_state:BIC = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:BIC" levels = 1 region = "STATE_EAST_BENGAL" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:BIC" levels = 6 region = "STATE_EAST_BENGAL" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_EAST_PRUSSIA = {
+		region_state:PRU = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:PRU" levels = 1 region = "STATE_EAST_PRUSSIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_EMILIA = {
+		region_state:LUC = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:LUC" levels = 1 region = "STATE_EMILIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_ESTREMADURA = {
+		region_state:POR = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:POR" levels = 1 region = "STATE_ESTREMADURA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_FLANDERS = {
+		region_state:BEL = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:BEL" levels = 1 region = "STATE_FLANDERS" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+			create_building = {
+				building = "building_distillery"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:BEL" levels = 3 region = "STATE_FLANDERS" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_alcohol_production" }
+			}
+		}
+	}
+	s:STATE_FRENCH_LOW_COUNTRIES = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:FRA" levels = 1 region = "STATE_FRENCH_LOW_COUNTRIES" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_GOIAS = {
+		region_state:BRZ = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:BRZ" levels = 1 region = "STATE_GOIAS" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_GOTALAND = {
+		region_state:SWE = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:SWE" levels = 1 region = "STATE_GOTALAND" }
+					building = { type = "building_lumber_mill" country = "c:SWE" levels = 1 region = "STATE_GOTALAND" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_GREATER_CAUCASUS = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_manor_house" country = "c:RUS" levels = 2 region = "STATE_GREATER_CAUCASUS" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_GREATER_POLAND = {
+		region_state:POL = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:POL" levels = 1 region = "STATE_GREATER_POLAND" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_GUERRERO = {
+		region_state:MEX = {
+			create_building = {
+				building = "building_distillery"
+				add_ownership = {
+					building = { type = "building_distillery" country = "c:MEX" levels = 1 region = "STATE_GUERRERO" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_alcohol_production" }
+			}
+		}
+	}
+	s:STATE_GUIZHOU = {
+		region_state:CHI = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:CHI" levels = 1 region = "STATE_GUIZHOU" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_HIGHLANDS = {
+		region_state:GBR = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:GBR" levels = 1 region = "STATE_HIGHLANDS" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_HOKUSHINETSU = {
+		region_state:JAP = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:JAP" levels = 1 region = "STATE_HOKUSHINETSU" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_HOLLAND = {
+		region_state:NET = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:NET" levels = 3 region = "STATE_HOLLAND" }
+					building = { type = "building_financial_district" country = "c:NET" levels = 3 region = "STATE_HOLLAND" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_HOME_COUNTIES = {
+		region_state:GBR = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:GBR" levels = 15 region = "STATE_HOME_COUNTIES" }
+					country = { country = "c:GBR" levels = 5 }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_HUNAN = {
+		region_state:CHI = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:CHI" levels = 2 region = "STATE_HUNAN" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_ILE_DE_FRANCE = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:FRA" levels = 2 region = "STATE_ILE_DE_FRANCE" }
+					building = { type = "building_financial_district" country = "c:FRA" levels = 1 region = "STATE_ILE_DE_FRANCE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_INDIANA = {
+		region_state:USA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:USA" levels = 1 region = "STATE_INDIANA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_JALISCO = {
+		region_state:MEX = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:MEX" levels = 1 region = "STATE_MEXICO" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_KANSAI = {
+		region_state:JAP = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:JAP" levels = 4 region = "STATE_KANSAI" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_KANTO = {
+		region_state:JAP = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:JAP" levels = 1 region = "STATE_KANTO" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_KASHMIR = {
+		region_state:KAS = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:KAS" levels = 2 region = "STATE_KASHMIR" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_KAZAN = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:RUS" levels = 1 region = "STATE_KAZAN" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_KIEV = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_distillery"
+				add_ownership = {
+					building = { type = "building_distillery" country = "c:RUS" levels = 3 region = "STATE_KIEV" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_alcohol_production" }
+			}
+		}
+	}
+	s:STATE_LA_PAZ = {
+		region_state:BOL = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:BOL" levels = 1 region = "STATE_LA_PAZ" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_LORRAINE = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:FRA" levels = 1 region = "STATE_LORRAINE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_LOWLANDS = {
+		region_state:GBR = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:GBR" levels = 1 region = "STATE_LOWLANDS" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_MADRAS = {
+		region_state:BIC = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:BIC" levels = 6 region = "STATE_MADRAS" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_MAINE = {
+		region_state:USA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:USA" levels = 1 region = "STATE_MAINE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_MALWA = {
+		region_state:BHO = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:BHO" levels = 2 region = "STATE_MALWA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_MANITOBA = {
+		region_state:HBC = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					company = { type = "company_hbc" country = "c:GBR" levels = 1 }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_MASSACHUSETTS = {
+		region_state:USA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:USA" levels = 1 region = "STATE_MASSACHUSETTS" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_MINSK = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:RUS" levels = 1 region = "STATE_MINSK" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:RUS" levels = 1 region = "STATE_MINSK" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_MOGILEV = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:RUS" levels = 1 region = "STATE_MOGILEV" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_MORAVIA = {
+		region_state:AUS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:AUS" levels = 1 region = "STATE_MORAVIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_MOSCOW = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:RUS" levels = 4 region = "STATE_MOSCOW" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_MYSORE = {
+		region_state:MYS = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:MYS" levels = 3 region = "STATE_MYSORE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_NEW_CASTILE = {
+		region_state:SPA = {
+			create_building = {
+				building = "building_distillery"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:SPA" levels = 2 region = "STATE_NEW_CASTILE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_alcohol_production" }
+			}
+		}
+	}
+	s:STATE_NEW_JERSEY = {
+		region_state:USA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:USA" levels = 1 region = "STATE_NEW_JERSEY" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_NEW_YORK = {
+		region_state:USA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:USA" levels = 1 region = "STATE_NEW_YORK" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_NIZHNY_NOVGOROD = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_manor_house" country = "c:RUS" levels = 1 region = "STATE_NIZHNY_NOVGOROD" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_NORRLAND = {
+		region_state:SWE = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:SWE" levels = 1 region = "STATE_NORRLAND" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_NORTHERN_MANCHURIA = {
+		region_state:CHI = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:CHI" levels = 2 region = "STATE_NORTHERN_MANCHURIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_NORTHERN_THRACE = {
+		region_state:TUR = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:TUR" levels = 1 region = "STATE_NORTHERN_THRACE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_NORTHERN_TRANSYLVANIA = {
+		region_state:TRS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:AUS" levels = 1 region = "STATE_AUSTRIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_NORTH_RHINE = {
+		region_state:PRU = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:PRU" levels = 1 region = "STATE_NORTH_RHINE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_NOVGOROD = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:RUS" levels = 1 region = "STATE_NOVGOROD" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_ORISSA = {
+		region_state:BIC = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:BIC" levels = 1 region = "STATE_ORISSA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_ORYOL = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_distillery"
+				add_ownership = {
+					building = { type = "building_distillery" country = "c:RUS" levels = 1 region = "STATE_ORYOL" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_alcohol_production" }
+			}
+		}
+	}
+	s:STATE_PENNSYLVANIA = {
+		region_state:USA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:USA" levels = 2 region = "STATE_PENNSYLVANIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_PERM = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:RUS" levels = 1 region = "STATE_PERM" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_PICARDY = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:FRA" levels = 3 region = "STATE_PICARDY" }
+					building = { type = "building_financial_district" country = "c:FRA" levels = 5 region = "STATE_ILE_DE_FRANCE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_POMERANIA = {
+		region_state:PRU = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:PRU" levels = 1 region = "STATE_POMERANIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_PROVENCE = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:FRA" levels = 2 region = "STATE_PROVENCE" }
+					building = { type = "building_financial_district" country = "c:FRA" levels = 3 region = "STATE_ILE_DE_FRANCE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_PUNJAB = {
+		region_state:PAN = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:PAN" levels = 4 region = "STATE_PUNJAB" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_RAJPUTANA = {
+		region_state:JAI = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:JAI" levels = 2 region = "STATE_RAJPUTANA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_RHONE = {
+		region_state:FRA = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:FRA" levels = 1 region = "STATE_RHONE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:FRA" levels = 2 region = "STATE_RHONE" }
+					building = { type = "building_financial_district" country = "c:FRA" levels = 1 region = "STATE_RHONE" }
+					building = { type = "building_financial_district" country = "c:FRA" levels = 4 region = "STATE_ILE_DE_FRANCE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_RUTHENIA = {
+		region_state:HUN = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:HUN" levels = 1 region = "STATE_RUTHENIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_SARDINIA = {
+		region_state:SAR = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:SAR" levels = 1 region = "STATE_SARDINIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_SAVOY = {
+		region_state:SAR = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:SAR" levels = 1 region = "STATE_SAVOY" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_SHANDONG = {
+		region_state:CHI = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:CHI" levels = 12 region = "STATE_SHANDONG" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_SOUTHERN_MANCHURIA = {
+		region_state:CHI = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:CHI" levels = 2 region = "STATE_SOUTHERN_MANCHURIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_SOUTHERN_TRANSYLVANIA = {
+		region_state:TRS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:TRS" levels = 1 region = "STATE_SOUTHERN_TRANSYLVANIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_SVEALAND = {
+		region_state:SWE = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:SWE" levels = 1 region = "STATE_SVEALAND" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_TABRIZ = {
+		region_state:PER = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:PER" levels = 3 region = "STATE_TABRIZ" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_TENNESSEE = {
+		region_state:USA = {
+			create_building = {
+				building = "building_distillery"
+				add_ownership = {
+					building = { type = "building_distillery" country = "c:USA" levels = 2 region = "STATE_TENNESSEE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_alcohol_production" }
+			}
+		}
+	}
+	s:STATE_TUSCANY = {
+		region_state:TUS = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:TUS" levels = 3 region = "STATE_TUSCANY" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_ULSTER = {
+		region_state:GBR = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:GBR" levels = 1 region = "STATE_ULSTER" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_VENETIA = {
+		region_state:AUS = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:AUS" levels = 6 region = "STATE_VENETIA" }
+					building = { type = "building_financial_district" country = "c:AUS" levels = 3 region = "STATE_VENETIA" }
+					building = { type = "building_financial_district" country = "c:AUS" levels = 3 region = "STATE_AUSTRIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_VITEBSK = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:RUS" levels = 1 region = "STATE_VITEBSK" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_VOLHYNIA = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:RUS" levels = 2 region = "STATE_INGRIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_WALES = {
+		region_state:GBR = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:GBR" levels = 1 region = "STATE_WALES" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_WALLACHIA = {
+		region_state:WAL = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:WAL" levels = 1 region = "STATE_WALLACHIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_WALLONIA = {
+		region_state:BEL = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:BEL" levels = 1 region = "STATE_WALLONIA" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_WESTERN_THRACE = {
+		region_state:TUR = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:TUR" levels = 2 region = "STATE_WESTERN_THRACE" }
+					building = { type = "building_financial_district" country = "c:TUR" levels = 1 region = "STATE_WESTERN_THRACE" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_WEST_BENGAL = {
+		region_state:BIC = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_lumber_mill" country = "c:BIC" levels = 1 region = "STATE_WEST_BENGAL" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:BIC" levels = 10 region = "STATE_WEST_BENGAL" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+	s:STATE_WEST_JAVA = {
+		region_state:DEI = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:NET" levels = 1 region = "STATE_HOLLAND" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_ZEALAND = {
+		region_state:DEN = {
+			create_building = {
+				building = "building_lumber_mill"
+				add_ownership = {
+					building = { type = "building_financial_district" country = "c:DEN" levels = 1 region = "STATE_ZEALAND" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_manual_sawing_lm" }
+			}
+		}
+	}
+	s:STATE_ZHEJIANG = {
+		region_state:CHI = {
+			create_building = {
+				building = "building_luxury_textile_mill"
+				add_ownership = {
+					building = { type = "building_luxury_textile_mill" country = "c:CHI" levels = 12 region = "STATE_ZHEJIANG" }
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes_luxury" }
+			}
+		}
+	}
+}

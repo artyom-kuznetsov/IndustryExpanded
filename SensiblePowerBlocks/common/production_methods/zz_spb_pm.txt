@@ -119,7 +119,6 @@ REPLACE:pm_electric_trains_principle_transport_3 = {
 	}
 	
 
-	required_input_goods = electricity
 }
 
 REPLACE:pm_diesel_trains_principle_transport_3 = {

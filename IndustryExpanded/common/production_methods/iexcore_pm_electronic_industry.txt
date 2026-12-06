@@ -67,7 +67,6 @@ REPLACE_OR_CREATE:pm_radios = {
 		}
 	}
 
-	required_input_goods = electricity
 }
 
 pm_lr_radios = {

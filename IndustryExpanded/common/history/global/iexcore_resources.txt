@@ -231,7 +231,6 @@
 		s:STATE_IRKUTSK = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_URAL = { add_state_trait = state_trait_large_copper_field }
 		s:STATE_TUVA = { add_state_trait = state_trait_small_copper_field }
-		s:STATE_CHUKOTKA = { add_state_trait = state_trait_small_copper_field }
 		s:STATE_KAMCHATKA = { add_state_trait = state_trait_small_copper_field }
 		s:STATE_NENETSIA = { add_state_trait = state_trait_medium_copper_field }
 		s:STATE_OKHOTSK = { add_state_trait = state_trait_medium_copper_field }

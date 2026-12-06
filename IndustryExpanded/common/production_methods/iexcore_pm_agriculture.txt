@@ -208,5 +208,4 @@ REPLACE_OR_CREATE:pm_electric_fencing = {
 		}
 	}
 
-	required_input_goods = electricity
 }

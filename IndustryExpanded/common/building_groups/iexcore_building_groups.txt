@@ -1,6 +1,8 @@
 ﻿
 bg_copper_mining = {
 	parent_group = bg_mining
+	capped_by_resources = no
+	stateregion_max_level = yes
 
 	default_building = building_copper_mine
 
