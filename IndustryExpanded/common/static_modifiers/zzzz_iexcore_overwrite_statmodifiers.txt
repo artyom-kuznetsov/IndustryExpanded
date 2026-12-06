@@ -26,12 +26,26 @@ REPLACE:state_turmoil_extreme = {
 	state_construction_mult = -0.5
 }
 
-INJECT:tax_modifier_very_low = {
-	state_shopkeepers_investment_pool_efficiency_mult = 0.15
-	state_capitalists_investment_pool_efficiency_mult = 0.15
+INJECT:tax_modifier_very_high = {
+	state_shopkeepers_investment_pool_efficiency_mult = -0.2
+	state_capitalists_investment_pool_efficiency_mult = -0.2
+	state_farmers_investment_pool_efficiency_mult = 	-0.2
+}
+
+INJECT:tax_modifier_high = {
+	state_shopkeepers_investment_pool_efficiency_mult = -0.1
+	state_capitalists_investment_pool_efficiency_mult = -0.1
+	state_farmers_investment_pool_efficiency_mult = 	-0.1
 }
 
 INJECT:tax_modifier_low = {
-	state_shopkeepers_investment_pool_efficiency_mult = 0.075
-	state_capitalists_investment_pool_efficiency_mult = 0.075
+	state_shopkeepers_investment_pool_efficiency_mult = 0.125
+	state_capitalists_investment_pool_efficiency_mult = 0.125
+	state_farmers_investment_pool_efficiency_mult = 0.125
+}
+
+INJECT:tax_modifier_very_low = {
+	state_shopkeepers_investment_pool_efficiency_mult = 0.25
+	state_capitalists_investment_pool_efficiency_mult = 0.25
+	state_farmers_investment_pool_efficiency_mult = 0.25
 }

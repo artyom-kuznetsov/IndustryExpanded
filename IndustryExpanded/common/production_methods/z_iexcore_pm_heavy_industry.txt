@@ -556,7 +556,8 @@ pm_insulated_cable = {
 	building_modifiers = {
 		workforce_scaled = {
 			# input goods
-			goods_input_fabric_add = 15		# 300
+			goods_input_fabric_add = 10		# 200
+			goods_input_copper_add = 2.5	# 100	# TOTAL 300
 			
 			# output goods
 			goods_output_wire_add = 13.5	# 405	# PROFIT 105
@@ -575,8 +576,9 @@ pm_rubber_insulation = {
 	building_modifiers = {
 		workforce_scaled = {
 			# input goods
-			goods_input_rubber_add = 10		# 400
-			goods_input_fabric_add = 10		# 200	# TOTAL 600
+			goods_input_rubber_add = 8		# 280
+			goods_input_copper_add = 3		# 120
+			goods_input_fabric_add = 8		# 160	# TOTAL 600
 			
 			# output goods
 			goods_output_wire_add = 30		# 900	# PROFIT 300

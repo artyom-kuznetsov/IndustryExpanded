@@ -321,8 +321,6 @@ REPLACE_OR_CREATE:pm_electric_trains = {
 			state_infrastructure_add = 30
 		}
 	}
-
-	required_input_goods = electricity
 }
 
 REPLACE_OR_CREATE:pm_diesel_trains = {
@@ -456,9 +454,6 @@ REPLACE_OR_CREATE:pm_electric_trains_principle_transport_3 = {
 			state_market_access_price_impact = 0.01
 		}
 	}
-	
-
-	required_input_goods = electricity
 }
 
 REPLACE_OR_CREATE:pm_diesel_trains_principle_transport_3 = {

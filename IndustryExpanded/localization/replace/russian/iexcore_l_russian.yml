@@ -18,6 +18,10 @@
  pm_power_fuel_logging:0 "Нефть"
  pm_power_none_logging:0 "Ручная работа"
  
+ # SYNTHETIC RUBBER
+ 
+ building_synthetic_rubber_factory:0 "Synthetic Rubber Factory"
+ 
  # MINING
  pm_high_pressure_engine_pump_building_iron_mine:0 "Двигатель высокого давления"
  pm_high_pressure_engine_pump_building_lead_mine:0 "$pm_high_pressure_engine_pump_building_iron_mine$"
@@ -166,6 +170,12 @@
  pm_automation_electric_drive:0 "Электроприводы"
  pm_automation_conveyor_production:0 "Конвейерное производство"
  pm_automation_assembly_lines:0 "Сборочные линии"
+ 
+ pm_automation_tooling_watertube_boiler:0 "$pm_automation_watertube_boiler$"
+ pm_automation_tooling_pneumatic_conveyor:0 "$pm_automation_pneumatic_conveyor$"
+ pm_automation_tooling_electric_drive:0 "$pm_automation_electric_drive$"
+ pm_automation_tooling_conveyor_production:0 "$pm_automation_conveyor_production$"
+ pm_automation_tooling_assembly_lines:0 "$pm_automation_assembly_lines$"
  
  pmg_automation_building_2500:0 "$pmg_automation$"
  pm_automation_pneumatic_conveyor_2500:0 "$pm_automation_pneumatic_conveyor$"

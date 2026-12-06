@@ -1,3 +1,28 @@
+[h1]Core v14.2.0[/h1]
+- Split Synthetic Rubber into a new building. 
+- - All vanilla companies supporting chemical plants now support it.
+- - All vanilla oil companies now support it as an extension building type.
+- Tooling Workshop automation now reduces tools output instead of demanding them in input.
+- Insulated Cable and Rubber Insulation PMs now needs copper and less cloth.
+- Added Farmers investment pool contribution modifiers to taxes.
+- Higher taxes now reduce investment pool contributions.
+- Lower taxes increase investment pool contributions more.
+- Fixed Butadiene PM was unavailable along with Nitrogen Fixation Process.
+
+[h2]UrbanismPlus v3.0[/h2]
+- Trade Centers:
+Trade Centers now expand automatically depending on urban center level in region.
+This will boost international trade and remove the need to micro trade centers by hand.
+
+- Reduced transportation output of Urban Centers
+- Ports are now a government building.
+- Increased Construction Sector level from Urban Centers.
+
+
+
+
+
+
 [h1]Core v14.1.0[/h1]
 - Overhauled [b]Steel Mills[/b] building PMs and brought this factory in line with others. Basically it was nerfed. 
 	- Construction cost reduced 800 >> 600.

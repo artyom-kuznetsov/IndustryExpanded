@@ -1,4 +1,38 @@
 ﻿
+### SYNTHETIC SILK ###
+
+pm_rayon_modern = {
+	texture = "gfx/pm_icons/rayon_focus.dds"
+
+	unlocking_technologies = {
+		automatic_machines
+	}
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_pollution_generation_add = 20
+		}
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_rubber_add = 5		# 200
+			goods_input_wood_add = 10		# 200
+			goods_output_dye_add = -15		# -450	# TOTAL 850
+			
+			
+			goods_output_silk_add = 45		# 2200	# PROFIT 1350
+		}
+
+		level_scaled = {
+			# employment
+			building_employment_laborers_add = -1000
+			building_employment_machinists_add = 1000
+		}
+	}
+}
+
 ### OIL REFINERY ###
 
 pm_oil_distillation = {
@@ -310,12 +344,7 @@ REPLACE_OR_CREATE:pm_nitrogen_fixation = {
 }
 
 
-### CHEMICAL PLANTS - SYNTHETIC RUBBER
-
-pm_no_synthetic_rubber = {
-	texture = "gfx/pm_icons/no_artificial_silk.dds"
-	
-}
+### SYNTHETIC RUBBER
 
 pm_isoprene = {
 	texture = "gfx/interface/icons/production_method_icons/elastics.dds"
@@ -327,10 +356,19 @@ pm_isoprene = {
 	
 	building_modifiers = {
 		workforce_scaled = {
-			goods_input_oil_add = 20			# 800
-			goods_output_fertilizer_add = -60	# 1800	# TOTAL 2400
+			goods_input_oil_add = 40				# 1600
+			goods_input_electricity_add = 10		# 300
+			goods_input_fertilizer_add = 10			# 300	# TOTAL 2100
 			
-			goods_output_rubber_add = 60		# 2400	# NO PROFIT	
+			goods_output_rubber_add = 80		# 3200		# PROFIT 1100
+		}
+
+		level_scaled = {
+			# employment
+			building_employment_laborers_add = 1500
+			building_employment_machinists_add = 1500
+			building_employment_engineers_add = 500
+			building_employment_shopkeepers_add = 500
 		}
 	}
 }
@@ -342,16 +380,21 @@ pm_bytadiene = {
 		common_synthetic_polymers
 	}
 	
-	unlocking_production_methods = {
-		pm_improved_fertilizer
-	}
-	
 	building_modifiers = {
 		workforce_scaled = {
-			goods_input_fuel_add = 20			# 1000
-			goods_output_fertilizer_add = -80	# 2400	# TOTAL 3400
+			goods_input_fuel_add = 40				# 2000
+			goods_input_electricity_add = 10		# 300
+			goods_input_fertilizer_add = 10			# 300	# TOTAL 2600
 			
-			goods_output_rubber_add = 85		# 3400	# NO PROFIT	
+			goods_output_rubber_add = 110			# 4400	# PROFIT 1800
+		}
+
+		level_scaled = {
+			# employment
+			building_employment_laborers_add = 1000
+			building_employment_machinists_add = 1500
+			building_employment_engineers_add = 1000
+			building_employment_shopkeepers_add = 500
 		}
 	}
 }
