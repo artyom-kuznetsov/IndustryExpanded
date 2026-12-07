@@ -1,6 +1,0 @@
-﻿#INJECT:building_trade_center = {
-#    buildable = no
-#    expandable = no
-#    downsizeable = no
-#    has_max_level = yes
-#}

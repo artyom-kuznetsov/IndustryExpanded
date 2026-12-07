@@ -1,0 +1,4 @@
+﻿l_english:
+ state_building_trade_center_max_level_add:0 "State Trade Center Level"
+ pmg_automatic_trade_centers:0 "Trade Centers"
+ pm_automatic_trade_centers:0 "Automatic Expansion"

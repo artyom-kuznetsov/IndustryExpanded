@@ -1,0 +1,8 @@
+﻿pm_automatic_trade_centers = {
+	texture = "gfx/interface/icons/building_icons/building_trade_center.dds"
+	state_modifiers = {
+		level_scaled = {
+			state_building_trade_center_max_level_add = 1
+		}
+	}
+}

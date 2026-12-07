@@ -1,3 +1,0 @@
-﻿INJECT:bg_trade = {
-    auto_place_buildings = yes
-}

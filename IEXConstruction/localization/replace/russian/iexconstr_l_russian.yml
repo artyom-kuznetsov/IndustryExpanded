@@ -1,6 +1,5 @@
 ﻿l_russian:
  # MODTYPES
- state_building_trade_center_max_level_add:0 "Уровень торгового центра в регионе"
  # MAIN
  pmg_base_building_construction_sector:0 "Основной материал"
  

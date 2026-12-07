@@ -1,0 +1,12 @@
+﻿INJECT:building_trade_center = {
+    buildable = no
+    expandable = no
+    downsizeable = no
+    has_max_level = yes
+}
+
+INJECT:building_urban_center = {
+	production_method_groups = {
+		pmg_automatic_trade_centers
+	}
+}

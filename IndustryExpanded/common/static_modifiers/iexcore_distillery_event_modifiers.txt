@@ -1,0 +1,4 @@
+﻿iexcore_distillery_molasses_flood = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds
+	building_throughput_add = -0.5
+}

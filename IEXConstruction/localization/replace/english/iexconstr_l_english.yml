@@ -1,6 +1,5 @@
 ﻿l_english:
  # MODTYPES
- state_building_trade_center_max_level_add:0 "State Trade Center Level"
  # MAIN
  pmg_base_building_construction_sector:0 "Main Material"
  

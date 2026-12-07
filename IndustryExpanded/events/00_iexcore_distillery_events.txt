@@ -1,0 +1,236 @@
+﻿# Replace these two events by their original IDs. Keep this file ahead of the vanilla event files.
+namespace = industrial_accident_events
+
+industrial_accident_events.4 = {
+	type = country_event
+	placement = scope:molasses_flood_state
+
+	title = industrial_accident_events.4.t
+	desc = industrial_accident_events.4.d
+	flavor = industrial_accident_events.4.f
+
+	event_image = {
+		video = "asia_factory_accident"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	icon = "gfx/interface/icons/event_icons/event_skull.dds"
+
+	duration = 3
+
+	fire_only_once = yes
+
+	trigger = {
+		# triggered by on_action - on_yearly_events
+		any_scope_state = {
+			has_building = building_distillery
+		}
+		NOT = {
+			has_variable = great_molasses_flood
+		}
+	}
+	immediate = {
+		random_scope_state = {
+			limit = {
+				has_building = building_distillery
+			}
+			save_scope_as = molasses_flood_state
+		}
+		set_variable = {
+			name = great_molasses_flood
+			value = yes
+		}
+	}
+
+	option = {
+		name = industrial_accident_events.4.a
+		ai_chance = {
+			base = 1
+			modifier = {
+				trigger = {
+					ai_avoids_radicals = yes
+				}
+				add = 10
+			}
+		}
+		default_option=yes
+		scope:molasses_flood_state = {
+			every_scope_building = {
+				limit = { is_building_type = building_distillery }
+				add_modifier = {
+					name = iexcore_distillery_molasses_flood
+					days = normal_modifier_time
+				}
+			}
+		}
+	}
+	option = {
+		name = industrial_accident_events.4.b
+		ai_chance = {
+			base = 1
+			modifier = {
+				trigger = {
+					ai_wants_radicals = yes
+				}
+				add = 10
+			}
+		}
+		scope:molasses_flood_state = {
+			add_radicals_in_state = {
+				pop_type = machinists
+				value = medium_radicals
+			}
+			add_radicals_in_state = {
+				pop_type = engineers
+				value = medium_radicals
+			}
+			add_radicals_in_state = {
+				pop_type = clerks
+				value = medium_radicals
+			}
+			add_radicals_in_state = {
+				pop_type = shopkeepers
+				value = medium_radicals
+			}
+		}
+	}
+}
+
+namespace = pm_events
+
+pm_events.3 = {
+	type = country_event
+	placement = scope:liquor_making_state
+
+	title = pm_events.3.t
+	desc = pm_events.3.d
+	flavor = pm_events.3.f
+
+	event_image = {
+		video = "unspecific_temperance_movement"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
+
+	duration = 3
+
+	cooldown = { days = stupidly_long_modifier_time }
+
+	trigger = {
+		# triggered by journal entry - je_prohibition [on_monthly_pulse]
+		any_scope_state = {
+			OR = {
+				is_production_method_active = {
+					building_type = building_distillery
+					production_method = pm_pot_stills
+				}
+				is_production_method_active = {
+					building_type = building_distillery
+					production_method = pm_patent_stills
+				}
+			}
+			NOR = {
+				has_modifier = liquor_production_ban
+				has_modifier = liquor_production_restrictions
+			}
+		}
+		ig:ig_devout ?= {
+			NOR = {
+				has_modifier = permitted_limited_liquor_production
+				has_modifier = permitted_unrestricted_liquor_production
+			}
+		}
+	}
+
+	immediate = {
+		random_scope_state = {
+			limit = {
+				OR = {
+					is_production_method_active = {
+						building_type = building_distillery
+						production_method = pm_pot_stills
+					}
+					is_production_method_active = {
+						building_type = building_distillery
+						production_method = pm_patent_stills
+					}
+				}
+				NOR = {
+					has_modifier = liquor_production_ban
+					has_modifier = liquor_production_restrictions
+				}
+			}
+			save_scope_as = liquor_making_state
+		}
+	}
+
+	option = {
+		name = pm_events.3.a
+		scope:liquor_making_state = {
+			add_modifier = {
+				name = liquor_production_ban
+				days = normal_modifier_time
+			}
+		}
+		if = {
+			limit = {
+				has_variable = prohibition_laws_var
+			}
+			custom_tooltip = prohibition_laws_pm.tt
+			change_variable = {
+				name = prohibition_laws_var
+				add = 5
+			}
+		}
+	}
+
+	option = {
+		name = pm_events.3.b
+		scope:liquor_making_state = {
+			add_modifier = {
+				name = liquor_production_restrictions
+				days = normal_modifier_time
+			}
+		}
+		ig:ig_devout ?= {
+			add_modifier = {
+				name = permitted_limited_liquor_production
+				days = normal_modifier_time
+			}
+		}
+		if = {
+			limit = {
+				has_variable = prohibition_laws_var
+			}
+			custom_tooltip = prohibition_laws_weak_pm.tt
+			change_variable = {
+				name = prohibition_laws_var
+				add = 2
+			}
+		}
+	}
+
+	option = {
+		name = pm_events.3.c
+		ig:ig_devout ?= {
+			add_modifier = {
+				name = permitted_unrestricted_liquor_production
+				days = normal_modifier_time
+			}
+		}
+		default_option = yes
+		if = {
+			limit = {
+				has_variable = prohibition_laws_var
+			}
+			custom_tooltip = prohibition_laws_bad_pm.tt
+			change_variable = {
+				name = prohibition_laws_var
+				subtract = 5
+			}
+		}
+	}
+}
