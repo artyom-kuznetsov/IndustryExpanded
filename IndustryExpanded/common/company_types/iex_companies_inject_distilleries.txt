@@ -53,12 +53,6 @@ INJECT:company_douro_wine_company = {
 	}
 }
 
-INJECT:company_bunge_born = {
-	building_types = {
-		building_distillery
-	}
-}
-
 INJECT:company_ynchausti_y_compania = {
 	building_types = {
 		building_distillery

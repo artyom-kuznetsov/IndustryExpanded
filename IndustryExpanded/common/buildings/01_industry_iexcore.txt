@@ -152,13 +152,30 @@ REPLACE:building_electrics_industry = {	# TELEPHONE FACTORY
 	}
 	
 	required_construction = construction_cost_very_high
+
+	ai_value = {
+		value = 1000
+
+		if = {
+			limit = {
+				owner ?= {
+					has_journal_entry = je_five_year_plan
+					je:je_five_year_plan ?= {
+						has_variable = five_year_plan_heavy_industry_var
+					}
+					five_year_plan_heavy_industry_goal_met = no
+				}
+			}
+			add = 2500
+		}
+	}
 	
 	possible = {
 		owner = {
 			NOT = {
 				OR = {
-					has_law = law_type:law_industry_banned
-					has_law = law_type:law_extraction_economy
+					has_law_or_variant = law_type:law_industry_banned
+					has_law_or_variant = law_type:law_extraction_economy
 				}
 			}
 		}
