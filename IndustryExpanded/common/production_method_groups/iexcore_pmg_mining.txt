@@ -1,5 +1,5 @@
 ﻿
-pmg_mining_equipment_building_copper_mine = {
+REPLACE:pmg_mining_equipment_building_copper_mine = {
 	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
 	production_methods = {
 		pm_picks_and_shovels_building_copper_mine
@@ -11,7 +11,7 @@ pmg_mining_equipment_building_copper_mine = {
 	}
 }
 
-pmg_explosives_building_copper_mine = {
+REPLACE:pmg_explosives_building_copper_mine = {
 	texture = "gfx/interface/icons/generic_icons/mixed_icon_base.dds"
 	production_methods = {
 		pm_no_explosives

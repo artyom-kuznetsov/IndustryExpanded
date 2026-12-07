@@ -30,22 +30,6 @@ goods_input_electronics_add = {
 	}
 }
 
-goods_output_copper_add = {
-	color=good
-	percent = no
-	game_data={
-		ai_value=0
-	}
-}
-
-goods_input_copper_add = {
-	color=bad
-	percent = no	
-	game_data={
-		ai_value=0
-	}
-}
-
 goods_output_plastics_add = {
 	color=good
 	percent = no
@@ -129,10 +113,3 @@ goods_output_meat_mult = {
 	}
 }
 
-goods_output_fabric_mult = {
-	color=good
-	percent = yes
-	game_data={
-		ai_value=0
-	}
-}
