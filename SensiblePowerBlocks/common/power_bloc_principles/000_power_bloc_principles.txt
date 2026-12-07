@@ -70,8 +70,6 @@ REPLACE:principle_construction_1 = {
 
 INJECT:principle_internal_trade_1 = {
 	member_modifier = {
-		country_convoy_contribution_to_market_owner_add = 0.2
-		country_convoy_damage_taken_mult = -0.5
 		state_infrastructure_mult = 0.1
 		
 		# Cheaper port connections
@@ -274,7 +272,7 @@ REPLACE:principle_aggressive_coordination_1 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
 		country_initiator_war_goal_maneuver_cost_mult = -0.3
-		country_war_exhaustion_casualties_mult = -0.15
+		country_war_support_casualties_mult = -0.15
 	
 		# Countries forced to join diplomatic plays of members, other countries are not happy about this threat
 		country_join_power_bloc_member_in_plays_bool = yes
@@ -467,7 +465,7 @@ REPLACE:principle_transport_1 = {
 
 	member_modifier = {
 		# Modifiers from previous level(s)
-		country_convoys_capacity_mult = 0.2
+		building_port_throughput_add = 0.2
 		state_infrastructure_from_population_mult = 0.25
 		state_infrastructure_from_population_max_mult = 0.25 
 		
@@ -512,12 +510,9 @@ REPLACE:principle_military_industry_1 = {
 		# Modifiers from previous level(s)	
 		building_automotive_industry_throughput_add = 0.1
 		building_arms_industry_throughput_add = 0.1
-		building_artillery_foundries_throughput_add = 0.1
-		building_military_shipyards_throughput_add = 0.1
+		building_artillery_foundry_throughput_add = 0.1
+		building_shipyard_throughput_add = 0.1
 		country_military_goods_cost_mult = -0.1
-		
-		# Supply routes use less convoys
-		character_supply_route_cost_mult = -0.33
 		
 		# Members get an unique mobilization option mechanic
 	}
@@ -909,7 +904,7 @@ REPLACE:principle_ideological_truth_1 = {
 		interest_group_in_opposition_agitator_popularity_add = -33
 		country_bolster_cost_mult = -0.25
 		country_suppression_cost_mult = -0.25		
-		country_party_whip_impact_mult = 0.2
+		country_party_whip_impact_add = 0.1
 		
 		country_legitimacy_base_add = 15
 	}
@@ -979,8 +974,8 @@ REPLACE:principle_navy_1 = {
 	}
 
 	member_modifier = {
-		# Increase interest gain from fleets
-		ship_interest_gain_mult = 0.1
+		# Increase naval power projection and flagship involvement
+		ship_power_projection_mult = 0.1
 		country_flagship_interest_gain_mult = 0.15
 		
 		country_ship_construction_progress_max_add = 5
