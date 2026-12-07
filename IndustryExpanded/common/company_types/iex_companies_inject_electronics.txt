@@ -61,3 +61,9 @@ INJECT:company_oevg = {
 		building_radios_assembly
 	}
 }
+
+INJECT:company_resita_works = {
+	extension_building_types = {
+		building_radios_assembly
+	}
+}

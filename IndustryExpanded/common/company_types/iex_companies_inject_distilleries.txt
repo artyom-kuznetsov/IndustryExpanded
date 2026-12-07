@@ -148,3 +148,9 @@ INJECT:company_cgv = {
 		building_distillery
 	}
 }
+
+INJECT:company_maslosoyuz = {
+	building_types = {
+		building_distillery
+	}
+}

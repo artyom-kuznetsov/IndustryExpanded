@@ -154,3 +154,15 @@ INJECT:company_ingolstadt_electrical_company = {
 		building_luxury_textile_mill
 	}
 }
+
+INJECT:company_kreenholmi_manufaktuur = {
+	building_types = {
+		building_luxury_textile_mill
+	}
+}
+
+INJECT:company_poznanski_cotton_products = {
+	building_types = {
+		building_luxury_textile_mill
+	}
+}

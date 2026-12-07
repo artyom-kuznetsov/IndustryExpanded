@@ -154,3 +154,15 @@ INJECT:company_white_star_line = {
 		building_lumber_mill
 	}
 }
+
+INJECT:company_dobrush_paper = {
+	extension_building_types = {
+		building_lumber_mill
+	}
+}
+
+INJECT:company_kharitonenko_and_son = {
+	extension_building_types = {
+		building_lumber_mill
+	}
+}
